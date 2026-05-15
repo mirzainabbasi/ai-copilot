@@ -1,0 +1,338 @@
+solid bracket
+  facet normal NaN NaN 8400
+    outer loop
+      vertex -60 -35 NaN
+      vertex 60 -35 NaN
+      vertex 60 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN 8400
+    outer loop
+      vertex -60 -35 NaN
+      vertex 60 35 NaN
+      vertex -60 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN -8400
+    outer loop
+      vertex -60 -35 NaN
+      vertex -60 35 NaN
+      vertex 60 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN -8400
+    outer loop
+      vertex -60 -35 NaN
+      vertex 60 35 NaN
+      vertex 60 -35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN 0
+    outer loop
+      vertex -60 -35 NaN
+      vertex -60 -35 NaN
+      vertex 60 -35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN 0
+    outer loop
+      vertex -60 -35 NaN
+      vertex 60 -35 NaN
+      vertex 60 -35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN 0
+    outer loop
+      vertex 60 -35 NaN
+      vertex 60 -35 NaN
+      vertex 60 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN 0
+    outer loop
+      vertex 60 -35 NaN
+      vertex 60 35 NaN
+      vertex 60 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN 0
+    outer loop
+      vertex 60 35 NaN
+      vertex 60 35 NaN
+      vertex -60 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN 0
+    outer loop
+      vertex 60 35 NaN
+      vertex -60 35 NaN
+      vertex -60 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN 0
+    outer loop
+      vertex -60 35 NaN
+      vertex -60 35 NaN
+      vertex -60 -35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN 0
+    outer loop
+      vertex -60 35 NaN
+      vertex -60 -35 NaN
+      vertex -60 -35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN -35 NaN
+      vertex NaN -35 NaN
+      vertex NaN 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN -35 NaN
+      vertex NaN 35 NaN
+      vertex NaN 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN -35 NaN
+      vertex NaN 35 NaN
+      vertex NaN 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN -35 NaN
+      vertex NaN 35 NaN
+      vertex NaN -35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN -35 NaN
+      vertex NaN -35 NaN
+      vertex NaN -35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN -35 NaN
+      vertex NaN -35 NaN
+      vertex NaN -35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN -35 NaN
+      vertex NaN -35 NaN
+      vertex NaN 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN -35 NaN
+      vertex NaN 35 NaN
+      vertex NaN 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN 35 NaN
+      vertex NaN 35 NaN
+      vertex NaN 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN 35 NaN
+      vertex NaN 35 NaN
+      vertex NaN 35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN 35 NaN
+      vertex NaN 35 NaN
+      vertex NaN -35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN 35 NaN
+      vertex NaN -35 NaN
+      vertex NaN -35 NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+  facet normal NaN NaN NaN
+    outer loop
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+      vertex NaN NaN NaN
+    endloop
+  endfacet
+endsolid bracket

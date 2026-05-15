@@ -1,0 +1,28 @@
+{
+  "name": "ai-copilot-monorepo",
+  "version": "1.0.0",
+  "description": "AI Copilot for Engineers - Full Stack SaaS Application",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n be,fe -c cyan,green \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install && cd ../python-microservice && pip install -r requirements.txt",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:python": "cd python-microservice && python app.py",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:build": "docker-compose build"
+  },
+  "keywords": [
+    "engineering",
+    "cad",
+    "ai",
+    "saas"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

@@ -1,0 +1,1 @@
+{"max_tokens":1024,"messages":[{"content":"You are an expert mechanical engineering AI assistant.","role":"system"},{"content":"Design a simple bracket","role":"user"}],"model":"nvidia/nemotron-3-super-120b-a12b:free","temperature":0.7}
